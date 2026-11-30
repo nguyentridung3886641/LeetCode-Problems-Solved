@@ -165,6 +165,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/1004-max-consecutive-ones-iii) |
 | [1109-corporate-flight-bookings](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/1109-corporate-flight-bookings) |
 | [1254-number-of-closed-islands](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/1254-number-of-closed-islands) |
+| [1357-apply-discount-every-n-orders](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/1357-apply-discount-every-n-orders) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -233,6 +234,7 @@
 | [0763-partition-labels](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/0763-partition-labels) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/0974-subarray-sums-divisible-by-k) |
 | [0997-find-the-town-judge](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/0997-find-the-town-judge) |
+| [1357-apply-discount-every-n-orders](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/1357-apply-discount-every-n-orders) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -294,6 +296,7 @@
 | [0208-implement-trie-prefix-tree](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/0208-implement-trie-prefix-tree) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/0211-design-add-and-search-words-data-structure) |
 | [0901-online-stock-span](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/0901-online-stock-span) |
+| [1357-apply-discount-every-n-orders](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/1357-apply-discount-every-n-orders) |
 ## Trie
 |  |
 | ------- |
