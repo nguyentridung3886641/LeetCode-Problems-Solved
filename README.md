@@ -850,4 +850,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/2097-valid-arrangement-of-pairs) |
+## Database
+|  |
+| ------- |
+| [0175-combine-two-tables](https://github.com/nguyentridung3886641/LeetCode-Problems-Solved/tree/master/0175-combine-two-tables) |
 <!---LeetCode Topics End-->
